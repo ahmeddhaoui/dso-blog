@@ -128,7 +128,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Sven Patrick Meier (spmse). Built with Docusaurus and 💚.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Ahmed Dhaoui. Built with Docusaurus and 💚<br> extended from the developer-akademie-starter`,
     },
     prism: {
       theme: prismThemes.github,
