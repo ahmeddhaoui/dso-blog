@@ -79,10 +79,10 @@ const config: Config = {
     // Replace with your project's social card
     image: 'img/docusaurus-social-card.jpg',
     navbar: {
-      title: 'My Site',
+      title: 'Lerntagebuch',
       logo: {
-        alt: 'My Site Logo',
-        src: 'img/logo.svg',
+        alt: 'Techda Logo',
+        src: 'img/TD.svg',
       },
       items: [
         {
@@ -92,7 +92,7 @@ const config: Config = {
           label: 'Docs',
         },
         {
-          href: 'https://github.com/spmse/dev-blog-template',
+          href: 'https://github.com/ahmeddhaoui/dso-blog',
           label: 'Github',
           position: 'right',
         },
