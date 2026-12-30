@@ -92,7 +92,7 @@ const config: Config = {
           label: 'Docs',
         },
         {
-          href: 'https://github.com/ahmeddhaoui/dso-blog',
+          href: process.env.GIT_REPOSITORY_URL,
           label: 'Github',
           position: 'right',
         },
@@ -108,23 +108,10 @@ const config: Config = {
               label: 'Tutorial',
               to: '/docs/guides/intro',
             },
-          ],
-        },
-        {
-          title: 'Community',
-          items: [
-            {
-              label: 'Stack Overflow',
-              href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-            },
-            {
-              label: 'Discord',
-              href: 'https://discordapp.com/invite/docusaurus',
-            },
-            {
-              label: 'Twitter',
-              href: 'https://twitter.com/docusaurus',
-            },
+          {
+            label: 'Projektseite',
+            to: '/docs/projects/overview',
+          }
           ],
         },
         {
@@ -132,7 +119,11 @@ const config: Config = {
           items: [
             {
               label: 'GitHub',
-              href: 'https://github.com/facebook/docusaurus',
+              href: process.env.GIT_REPOSITORY_URL,
+            }, 
+            {
+              label: 'Template', 
+              href: 'https://github.com/Developer-Akademie-DevSecOpsKurs/dev-blog-template',
             }
           ],
         },
@@ -163,9 +154,7 @@ const config: Config = {
 if (blogEnabled) {
   const themeConfig = config.themeConfig as Preset.ThemeConfig;
   (themeConfig.navbar as any).items.push({to: '/blog', label: 'Blog', position: 'left'});
-  (
-    themeConfig.footer as any
-  ).links[2].items.push({
+  (themeConfig.footer as any)?.links?.at(-1)?.items?.push({
     to: '/blog',
     label: 'Blog',
   });
