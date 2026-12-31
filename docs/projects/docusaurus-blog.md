@@ -26,9 +26,28 @@ import GithubLinkAdmonition from '@site/src/components/GithubLinkAdmonition';
 ## Quickstart
 
 1. Clone the project repository.
-2. Install the project dependencies using `npm install`.
-3. Start the local development server using `npm start`.
-4. Build the website using `npm run build`.
+
+   ```bash
+   git clone <repository-url>
+   ```
+
+2. Install the project dependencies.
+
+   ```bash
+   npm install
+   ```
+
+3. Start the local development server.
+
+   ```bash
+   npm start
+   ```
+
+4. Build the website.
+
+   ```bash
+   npm run build
+   ```
 
 ## Description
 
